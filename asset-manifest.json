@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/ECOMMERCE_APP/static/css/main.24ded8f9.css",
+    "main.js": "/ECOMMERCE_APP/static/js/main.f3ff4080.js",
+    "static/media/banner.gif": "/ECOMMERCE_APP/static/media/banner.bcd0b2b9c4ed59b080ea.gif",
+    "static/media/product2.jpg": "/ECOMMERCE_APP/static/media/product2.a74a0595b43ec0e844f5.jpg",
+    "static/media/product1.jpg": "/ECOMMERCE_APP/static/media/product1.eabba695323f262ef08a.jpg",
+    "static/media/product3.jpg": "/ECOMMERCE_APP/static/media/product3.4cd5c20e5f653468dc66.jpg",
+    "static/media/product4.jpg": "/ECOMMERCE_APP/static/media/product4.4cd5c20e5f653468dc66.jpg",
+    "index.html": "/ECOMMERCE_APP/index.html",
+    "main.24ded8f9.css.map": "/ECOMMERCE_APP/static/css/main.24ded8f9.css.map",
+    "main.f3ff4080.js.map": "/ECOMMERCE_APP/static/js/main.f3ff4080.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.24ded8f9.css",
+    "static/js/main.f3ff4080.js"
+  ]
+}
